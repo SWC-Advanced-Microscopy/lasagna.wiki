@@ -5,4 +5,4 @@ Say you want a new sub-menu under "Plugins" called "awesome_plugins" and you wan
 * `mkdir lasagna/lasagna/plugins/awesome_plugins`
 * `touch lasagna/lasagna/plugins/awesome_plugins/__init__.py`
 * Add the new directory to `pluginPaths` in `lasagna_prefs.yml`
-* Add your plugin to the new directory
+* Add your plugin to the new directory. It should have a file name ending in `_plugin.py`
