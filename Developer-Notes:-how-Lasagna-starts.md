@@ -1,0 +1,5 @@
+Once you have run `pip install -e`, as described in the README file, you can start Lasagna using the `lasagna` command from the command line. 
+This script acts as an entry point for [lasagna.main](https://github.com/SainsburyWellcomeCentre/lasagna/blob/master/lasagna/main.py). 
+`lasagna.main` is a short module that creates an instance of the class [lasagna.lasagna_object.Lasagna](https://github.com/SainsburyWellcomeCentre/lasagna/blob/master/lasagna/lasagna_object.py), processes any command line arguments, links some Qt signals and slots, and presents the running GUI to the user. 
+The `Lasagna` class is the big one which does all the heavy lifting. 
+It builds the GUI, defines a bunch of properties which will be needed later, finds and incorporates [IO modules, ingredients, and plugins](https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Developer-Notes:-general-code-organisation), contains methods for updating the axes as the user interacts with them, etc. 
