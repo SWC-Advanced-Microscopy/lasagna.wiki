@@ -18,7 +18,7 @@ Available loaders are:
 * `sparse_point_io.py` is a module that loads sparse points, such as locations of cell bodies. It reads a variety of file types such as MaSIV, VV, and Lasagna PTS files.
 * `line_reader_plugin.py` is similar to sparse points, but points are associated with lines.
 * `tree_reader_plugin.py` is another class (similar to the line reader) that reads in tree data, such as traced axons. 
-* `LSM_reader_plugin.py` Reads LSM files but hasn't been well tested. 
+* `LSM_reader_plugin.py` reads LSM files but hasn't been well tested. 
 
 ## Ingredients
 The ingredients are classes which live in `/lasagna/lasagna/ingredients` and inherit 
