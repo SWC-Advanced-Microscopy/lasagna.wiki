@@ -32,6 +32,6 @@ Although Lasagna is designed to be flexible, it is being developed with the foll
 Follow the install instructions on the README then run `lasagna -D` to download example data and test out the viewer. 
 
 ## Advanced use
-Overall organisation is described in [here](https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Developer-Notes----general-code-organisation). 
+Overall organisation is described in [here](https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Developer-Notes:-general-code-organisation). 
 You can learn about [adding new plugins here](https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Developer-How-To). 
 A [little information about writing new plugins](https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Writing-Plugins) also exists. 
