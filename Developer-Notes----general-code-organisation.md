@@ -31,4 +31,4 @@ Ingredients include things such as:
 
 ## Plugins
 Plugins live in `lasagna/lasagna/plugins`. 
-They inherit [lasagna_plugin](https://github.com/SainsburyWellcomeCentre/lasagna/blob/master/lasagna/plugins/lasagna_plugin.py)
+They inherit [lasagna_plugin](https://github.com/SainsburyWellcomeCentre/lasagna/blob/master/lasagna/plugins/lasagna_plugin.py).
