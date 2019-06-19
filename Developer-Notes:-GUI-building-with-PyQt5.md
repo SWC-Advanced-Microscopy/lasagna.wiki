@@ -19,3 +19,4 @@ The most important thing is that the name should reflect what sort of GUI elemen
 
 ### Useful links
 * [Adding drop-down combo boxes](https://pythonprogramming.net/drop-down-button-window-styles-pyqt-tutorial/)
+* [tutorialspoint.com/pyqt](https://www.tutorialspoint.com/pyqt)
