@@ -13,6 +13,7 @@
   <li><a href="https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Writing-Plugins">Writing plugins</a></li>
   <li><a href="https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Developer-Notes:-How-Lasagna-starts">How Lasagna starts</a></li>
   <li><a href="https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Developer-How-To">How To</a></li>
+  <li><a href="https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Developer-Notes:-GUI-building-with-PyQt5">GUI building with PyQt5</a>
  </ul>
 
 </ul>
