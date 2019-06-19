@@ -11,5 +11,11 @@ Another good tutorial source is [zetcode.com](http://zetcode.com/gui/pyqt5/).
 This [official page](https://www.riverbankcomputing.com/static/Docs/PyQt5/designer.html) should also help to get you started. 
 Depending on what you're trying to achieve, you may need to get familiar with the [reference pages for Qt](https://doc.qt.io/qt-5/reference-overview.html), which are written for C but you can figure out how to interpret them for Python with a little experience. 
 
+The main thing you need to know with Qt Designer, is that you should name your GUI elements with sensible names using the **objectName** property in the **Property Editor** window. 
+It is with these names that you will interact with the elements later in Python. 
+Follow naming conventions used elsewhere in Lasagna. 
+e.g. name buttons `SOMETHING_pushButton`. 
+The most important thing is that the name should reflect what sort of GUI element this is. 
+
 ### Useful links
 * [Adding drop-down combo boxes](https://pythonprogramming.net/drop-down-button-window-styles-pyqt-tutorial/)
