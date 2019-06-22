@@ -2,10 +2,11 @@ This page covers issues a developer might run into when adding features and also
 
 ### Contribution guidelines
 Lasagna adheres to PEP8 and commits should be passed through [Black](https://black.readthedocs.io/en/latest/). 
+You may leave two empty lines after method definitions to improve readability. 
 Preference is for commits to go to `development` and only merge commits into `master`. 
-Exceptions to this are hings like modifications to the readme, changelog, or perhaps small bugfixes. 
+Exceptions to this are things like modifications to the readme, changelog, or perhaps small bugfixes. 
 Please avoid creating a branch per feature in this repository. 
-If you wish to do this, please clone the repo, branch, make changes, then file a pull request into `development` or perhaps `master`. 
+If you wish to do this, clone the repo, branch, make changes, then merge or pull request into `development` or perhaps `master`. 
 
 ### How to add a plugin directory
 Say you want a new sub-menu under "Plugins" called "awesome_plugins" and you want to bundle these with Lasagna:
