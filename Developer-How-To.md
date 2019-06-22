@@ -2,7 +2,6 @@ This page covers issues a developer might run into when adding features and also
 
 ### Contribution guidelines
 * Lasagna adheres to PEP8 and commits should be passed through [Black](https://black.readthedocs.io/en/latest/). 
-* You may leave two empty lines after method definitions to improve readability. 
 * Class names are camel case.
 * Method names and variable names are snake case. You may mix snake and camel case in rare exceptions (e.g. because the snake case name becomes overly long).
 * Preference is for commits to go to `development` and only merge commits into `master`. 
