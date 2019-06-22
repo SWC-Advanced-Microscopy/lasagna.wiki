@@ -3,7 +3,7 @@ You can trace electrode tracks in Lasagna with `Plugins` > `Annotation plugins` 
 ### Steps
 * Load the image stacks. You may load multiple channels.
 * Start the plugin.
-* Check "Interactive" and select "Piecewise" from the drop-down selector box under Add/Remove.
+* Select "Piecewise" from the drop-down selector box under Add/Remove.
 * Scan through the stack to get a feel for where the track is. 
 * Use left-click to place the first point at the brain surface where the electrode entered. You may click on any of the axes, but the coronal plane may be easiest.
 * Continue scrolling through the brain and adding points. New points are appended to the end of the line.
