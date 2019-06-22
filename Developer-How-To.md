@@ -1,11 +1,13 @@
 This page covers issues a developer might run into when adding features and also guidelines for contributing.
 
 ### Contribution guidelines
-Lasagna adheres to PEP8 and commits should be passed through [Black](https://black.readthedocs.io/en/latest/). 
-You may leave two empty lines after method definitions to improve readability. 
-Preference is for commits to go to `development` and only merge commits into `master`. 
+* Lasagna adheres to PEP8 and commits should be passed through [Black](https://black.readthedocs.io/en/latest/). 
+* You may leave two empty lines after method definitions to improve readability. 
+* Class names are camel case.
+* Method names and variable names are snake case. You may mix snake and camel case in rare exceptions (e.g. because the snake case name becomes overly long).
+* Preference is for commits to go to `development` and only merge commits into `master`. 
 Exceptions to this are things like modifications to the readme, changelog, or perhaps small bugfixes. 
-Please avoid creating a branch per feature in this repository. 
+* Please avoid creating a branch per feature in this repository. 
 If you wish to do this, clone the repo, branch, make changes, then merge or pull request into `development` or perhaps `master`. 
 
 ### How to add a plugin directory
