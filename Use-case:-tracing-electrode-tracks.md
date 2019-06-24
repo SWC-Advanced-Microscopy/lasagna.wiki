@@ -37,4 +37,9 @@ The autofluoresence may well look grainy, but the tracks should be bright.
 Once you are happy with the track hit "Add it!" in the add_line_plugin GUI. The points and fit will change colour and be named according to the name you previously entered in the plugin window. 
 Save the track by right-clicking on the ingredient containing the string `_pts`.
 The plugin is new and might crash: save tracks once created. 
-To a new line, [enter a new name in the plugin GUI](https://github.com/SainsburyWellcomeCentre/lasagna/issues/210) and start clicking on a new track. 
+To a new line, [enter a new name in the plugin GUI](https://github.com/SainsburyWellcomeCentre/lasagna/issues/210) and start clicking on a new track.
+
+### Re-loading data
+You can currently re-load data via the main Lasagna GUI by doing `File` > `Load ingredient` > `Sparse Point Read`. 
+This shows the clicked points not the line.
+Currently there is no option to show the data in line form. 
