@@ -11,7 +11,7 @@ Once a base stack is loaded you may navigate it with the mouse:
 * **Pan** by left-clicking and dragging one of the 2-D views. The other two views follow the view being panned.
 * Mouse wheel to **zoom** all three views in and out.
 * Explore **different slices** within one 2-D view by ctrl-wheel. Go faster with shift-ctrl-wheel
-* **Dynamically slice** the other two views by ctrl-dragging (i.e. ctrl+left mouse+drag). The other two axes will show two orthogonal slices taken at the planes of the X and Y cross-hairs. As the cross-hairs are moved across the image, the slices shown in the other two plots update automatically.
+* **Dynamically slice** the other two views by ctrl-dragging (i.e. ctrl+left-mouse+drag). On a Mac this is command+left-mouse+drag. The other two axes will show two orthogonal slices taken at the planes of the X and Y cross-hairs. As the cross-hairs are moved across the image, the slices shown in the other two plots update automatically.
 * If you lose the sample due to zooming out too much, hit the **reset** (green circular arrow) button in the toolbar
 
 ## Changing image properties
