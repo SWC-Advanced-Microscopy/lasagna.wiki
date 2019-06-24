@@ -1,5 +1,6 @@
 You can trace electrode tracks in Lasagna with `Plugins` > `Annotation plugins` > `Add line plugin`. 
 On an Apple laptop you will [need an external mouse](https://github.com/SainsburyWellcomeCentre/lasagna/issues/199). 
+Please report any crashes or other issues with this procedure. 
 
 ## Steps
 
