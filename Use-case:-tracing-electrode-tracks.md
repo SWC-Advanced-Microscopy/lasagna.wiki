@@ -1,7 +1,10 @@
 You can trace electrode tracks in Lasagna with `Plugins` > `Annotation plugins` > `Add line plugin`. 
 
-### Steps
-* Load the image stacks. You may load multiple channels.
+## Steps
+
+* Load the image stacks with `File` > `Load ingredient` > `New image stack`. The whole stack is loaded into RAM. During loading the GUI [is unresponsive](https://github.com/SainsburyWellcomeCentre/lasagna/issues/213). Just wait and it will load. 
+* You may load multiple channels and they will be automatically overlaid in different colours. 
+
 * Start the plugin.
 * Select "Piecewise" from the drop-down selector box under Add/Remove.
 * Scan through the stack to get a feel for where the track is. 
