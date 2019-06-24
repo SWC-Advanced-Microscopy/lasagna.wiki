@@ -8,7 +8,7 @@ On an Apple laptop you will [need an external mouse](https://github.com/Sainsbur
 * You may load multiple channels and they will be automatically overlaid in different colours. 
 * If you see nothing when the images are loaded, just change the look-up table by dragging the slider box in the histogram. 
 * If you wish to change the displayed orientation of the sample go to the "axis" tab and use the "flip stacks" button. e.g. if the sample is flipped in the coronal plane, click the third button.  
-# Lasagna assumes samples are isotropic. Say your data were acquired at 5x5x20 microns. To get square images you should go to the Axis tab and set "View 2" to 4 and "View 3" to 0.25
+* Lasagna assumes samples are isotropic. Say your data were acquired at 5x5x20 microns. To get square images you should go to the Axis tab and set "View 2" to 4 and "View 3" to 0.25
 
 ### Starting the plugin
 * Start the plugin: `Plugins` > `annotation_plugins` > `add_line_plugin`
