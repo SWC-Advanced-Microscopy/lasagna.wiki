@@ -34,4 +34,5 @@ The autofluoresence may well look grainy, but the tracks should be bright.
 
 ### Committing the track
 Once you are happy with the track hit "Add it!" in the add_line_plugin GUI. The points and fit will change colour and be named according to the name you previously entered in the plugin window. 
+Save the track by right-clicking on the ingredient containing the string `_pts`.
 To a new line, [enter a new name in the plugin GUI](https://github.com/SainsburyWellcomeCentre/lasagna/issues/210) and start clicking on a new track. 
