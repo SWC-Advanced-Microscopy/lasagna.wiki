@@ -2,7 +2,7 @@
 Install instructions on README. 
 Start with `lasagna -D` for a demo.
 
-## Loading adata
+## Loading data
 Lasagna currently accepts only single-channel 3D data that can be loaded completely into RAM. Data may be in the form of TIFF stacks or MHD files. Go to `File > Load ingredient` and select `New base stack`. A "base stack" is the first 3D image stack to be loaded. All other data, such as overlaid image stacks or points, are added on top of this base stack. Whenever a new base stack is loaded, any other plotted or loaded data are discarded.
 
 ## Navigating 3D data
