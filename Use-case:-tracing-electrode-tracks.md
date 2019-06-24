@@ -25,7 +25,7 @@ The autofluoresence may well look grainy, but the tracks should be bright.
 * If you have multiple tracks, name your first track in the GUI. 
 * Use left-click to place the first point at the brain surface where the electrode entered. You may click on any of the axes, but the coronal plane may be easiest.
 * Continue scrolling through the brain and adding points. New points are appended to the end of the line.
-* You can extend the range of depths over which the line and points are visible by altering the "z-spread" values. Separate values for each axis. 
+* You can extend the range of depths over which the line and points are visible by altering the "z-spread" values. Separate values for each axis. Likely you will want quite large Z-spread numbers for the non-coronal views [as the program currently uses distance to the nearest clicked point to decide what to show](https://github.com/SainsburyWellcomeCentre/lasagna/issues/218).
 * You change the colour of the points or lines by clicking on the "ingredient" in the list (the points are called "addLine_currentLine") then changing the color, line width, etc, with the options below. The line is "addLine_fit_currentLine. We are aware this is naming system is not intuitive. 
 
 ### Modifying the track
