@@ -29,7 +29,7 @@ The autofluoresence may well look grainy, but the tracks should be bright.
 * You change the colour of the points or lines by clicking on the "ingredient" in the list (the points are called "addLine_currentLine") then changing the color, line width, etc, with the options below. The line is "addLine_fit_currentLine. We are aware this is naming system is not intuitive. 
 
 ### Modifying the track
-* If you make a mistake, you can **delete** a point by selecting the ""Remove" radio button. The highlighted point nearest the mouse will be removed when you left-click. Return to "Add" mode when done. 
+* If you make a mistake, you can **delete** a point by selecting the ""Remove" radio button. The highlighted point nearest the mouse will be removed when you right-click. Return to "Add" mode when done. 
 * You may go back an insert points between others by right-clicking on a point. It now becomes highlighted. You can highlight a different point, again with a right-click, if needed. You may cancel insert mode by right-clicking again near the highlighted point. The next point you add by left-clicking will be added between the highlighted point and the one before it. 
 
 ### Committing the track
