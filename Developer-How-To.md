@@ -15,3 +15,9 @@ Say you want a new sub-menu under "Plugins" called "awesome_plugins" and you wan
 * `touch lasagna/lasagna/plugins/awesome_plugins/__init__.py`
 * Add the new directory to `pluginPaths` in `lasagna_prefs.yml`
 * Add your plugin to the new directory. It should have a file name ending in `_plugin.py`
+
+### How to start the embedded console
+```
+lasagna -C
+```
+Then type: `%gui qt` into the ipython prompt that opens up. The Lasagna object is called `tasty`.
