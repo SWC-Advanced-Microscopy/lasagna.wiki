@@ -20,8 +20,14 @@ Upon first load, the plugin creates an empty default preferences file in
 `HOME_DIR/.lasagna/ARA_plugin_prefs.yml` 
 
 The user is prompted to edit this file in order to point the plugin to where the ARA files are stored.  
-An [example preferences file](https://github.com/sainsburywellcomecentre/lasagna/blob/master/ARA/example_preferences.yml) is included.
+The preferences file should look like this:
 
+```
+ara_paths: [/Volumes/data/ReferenceAtlas/ARA_CCFv3/ARA_25_micron_mhd]
+enableNameInStatusBar: true
+enableOverlay: true
+loadFirstAtlasOnStartup: true
+```
 
 
 ## Setting up the plugin
