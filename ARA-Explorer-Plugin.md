@@ -24,7 +24,7 @@ An [example preferences file](https://github.com/sainsburywellcomecentre/lasagna
 
 
 
-## Setting up the plugin<
+## Setting up the plugin
 
 The plugin needs access to the following files:
 
