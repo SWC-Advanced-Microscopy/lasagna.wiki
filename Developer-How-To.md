@@ -20,4 +20,4 @@ Say you want a new sub-menu under "Plugins" called "awesome_plugins" and you wan
 ```
 lasagna -C
 ```
-Then type: `%gui qt` into the ipython prompt that opens up. The Lasagna object is called `tasty`.
+The Lasagna object is called `tasty`.
