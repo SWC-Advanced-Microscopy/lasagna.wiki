@@ -6,15 +6,15 @@ Please report any crashes or other issues with this procedure.
 
 ### Load image stacks
 * Load the image stacks with `File` > `Load ingredient` > `New image stack`. The whole stack is loaded into RAM. During loading the GUI [is unresponsive](https://github.com/SainsburyWellcomeCentre/lasagna/issues/213). Just wait and it will load. 
-* You may load multiple channels and they will be automatically overlaid in different colours. 
+* You may load multiple channels one after the other and they will be automatically be overlaid in different colours. 
 * If you see nothing when the images are loaded, just change the look-up table by dragging the slider box in the histogram. 
 * Lasagna assumes samples are isotropic. Say your data were acquired at 5x5x20 microns. To get square images you should go to the Axis tab and set "View 2" to 4 and "View 3" to 0.25
 
 
 ### Starting the plugin
 * Start the plugin: `Plugins` > `annotation_plugins` > `add_line_plugin`
-* Click on the "Points" tab.
-* Select "Piecewise" from the drop-down selector box under Add/Remove.
+* Click on the "Points" tab in the main Lasagna window.
+* Select "Piecewise" from the drop-down selector box under Add/Remove, this will join the points you click with straight lines. You can also select "3D line", which fits a straight line to the points you click. 
 
 ### Exploring the stack
 Scan through the stack to get a feel for where the track is. 
@@ -35,7 +35,8 @@ The autofluoresence may well look grainy, but the tracks should be bright.
 
 ### Committing the track
 Once you are happy with the track hit "Add it!" in the add_line_plugin GUI. The points and fit will change colour and be named according to the name you previously entered in the plugin window. 
-Save the track by right-clicking on the ingredient containing the string `_pts`.
+Save the track by right-clicking on the line fit ingredient.
+This will save interpolated points (one point per pixel).
 The plugin is new and might crash: save tracks once created. 
 To a new line, [enter a new name in the plugin GUI](https://github.com/SainsburyWellcomeCentre/lasagna/issues/210) and start clicking on a new track.
 
