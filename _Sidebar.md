@@ -7,6 +7,11 @@
   <li><a href="https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Elastix-Image-Registation-Plugin">Elastix</a></li>
   </ul>
 
+<li>Use cases</li>
+  <ul>
+  <li><a href="https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Use-case:-tracing-electrode-tracks">Tracing electrode tracks</a></li>
+  </ul>
+
 <li>Developer</li>
   <ul>
   <li><a href="https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Developer-Notes:-general-code-organisation">Code organisation</a></li>
