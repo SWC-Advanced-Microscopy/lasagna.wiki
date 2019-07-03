@@ -43,8 +43,8 @@ Once you are happy with the track hit "Add it!" in the add_line_plugin GUI. The 
 Save the track by right-clicking on the **line fit** ingredient.
 This will save interpolated points (one point per pixel).
 You don't need to save the points you clicked, they aren't important. 
-The plugin is new and might crash: save tracks once created. 
-To a new line, [enter a new name in the plugin GUI](https://github.com/SainsburyWellcomeCentre/lasagna/issues/210) and start clicking on a new track.
+Save tracks as you create them. 
+To begin a new line, [enter a new name for the trace in the plugin GUI](https://github.com/SainsburyWellcomeCentre/lasagna/issues/210) and start clicking on a new track.
 
 ### Re-loading data
 You can currently re-load data via the main Lasagna GUI by doing `File` > `Load ingredient` > `Sparse Point Read`. 
