@@ -4,6 +4,9 @@ The Lasagna Elastix plugin provides a simple graphical front-end for the Elastix
 To get Elastix to do what you want, you will have to understand how configure the registration settings. A good starting point is the [Elastix PDF manual](http://elastix.isi.uu.nl/doxygen/index.html). 
 This is necessary reading for beginners.
 
+The Elastix plugin is aimed at users wishing to explore different registration parameters. 
+Our [ARA_Tools](https://github.com/SainsburyWellcomeCentre/ara_tools) MATLAB package performs registration of mouse brains to the Allen Template brain and also offers tools for registering annotations (electrode tracks, traced neurons, etc) into the common space. 
+
 ## What does the Elastix Plugin do?
 The Elastix install is comprised of two binaries: `elastix`, which calculates transformation coefficients based on a pair of images and optionally produces the transformed (result) images, and `transformix`, which applies pre-existing transformation coefficients (calculated by `elastix`) to any desired image or a collection of sparse points. 
 The calculation of the registration coefficients is highly configurable via a settings file that is passed as an input argument to the `elastix` binary. 
