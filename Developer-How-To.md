@@ -21,3 +21,8 @@ Say you want a new sub-menu under "Plugins" called "awesome_plugins" and you wan
 lasagna -C
 ```
 The Lasagna object is called `tasty`.
+
+### Examples
+To change the z-spread in axis three you can do:
+`tasty.view3Z_spinBox.setValue(2)`
+
