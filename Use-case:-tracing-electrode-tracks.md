@@ -50,3 +50,4 @@ To begin a new line, [enter a new name for the trace in the plugin GUI](https://
 You can currently re-load data via the main Lasagna GUI by doing `File` > `Load ingredient` > `Sparse Point Read`. 
 This shows the clicked points not the line.
 Currently there is no option to show the data in line form. 
+Note that the origin pixel is the top left corner of the first plane. 
