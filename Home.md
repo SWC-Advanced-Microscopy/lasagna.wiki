@@ -32,6 +32,11 @@ Although Lasagna is designed to be flexible, it is being developed with the foll
 Follow the install instructions on the README then run `lasagna -D` to download example data and test out the viewer. 
 See the [usage instructions](https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Usage-instructions) for more details. 
 
+## Coordinate framework
+The coordinates are all in pixels. 
+The first frame in the imported Z-stack is z=0. 
+The top left pixel of this is the origin. 
+
 ## Advanced use
 Overall organisation is described in [here](https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Developer-Notes:-general-code-organisation). 
 You can learn about [adding new plugins here](https://github.com/SainsburyWellcomeCentre/lasagna/wiki/Developer-How-To). 
