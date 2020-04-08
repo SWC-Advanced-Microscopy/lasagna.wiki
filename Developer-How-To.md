@@ -23,6 +23,7 @@ lasagna -C
 The Lasagna object is called `tasty`.
 
 ### Examples
-To change the z-spread in axis three you can do:
+* To change the z-spread in axis three you can do:
 `tasty.view3Z_spinBox.setValue(2)`
 
+* Access the [PyQtGraph border viewBox](http://www.pyqtgraph.org/documentation/graphicsItems/viewbox.html) property of the first axis: `tasty.axes2D[0].view.getViewBox().border `
